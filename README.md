@@ -122,3 +122,7 @@ Kalpurush সরাসরি bundled (SIL OFL license, `assets/fonts/`) — ক�
 
 সেটিংস প্যানেলে (⚙️) এক্সপোর্ট/ইম্পোর্ট বাটন আছে — পুরো সেটিংস ও দৈনিক লগ একটি JSON ফাইলে
 ব্যাকআপ/রিস্টোর করা যায়।
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
